@@ -144,5 +144,6 @@
   "143": {"id": 1034221, "type": "int", "class": "super", "tx": 6, "ty": -4},
   "144": {"id": 1033841, "type": "teq", "class": "extreme", "tx": 6, "ty": -4},
   "145": {"id": 1034301, "type": "phy", "class": "super", "tx": 6, "ty": -4},
-  "146": {"id": 1034731, "type": "teq", "class": "super", "tx": 6, "ty": -4}
+  "146": {"id": 1034731, "type": "teq", "class": "super", "tx": 6, "ty": -4},
+  "147": {"id": 1027821, "type": "phy", "class": "super", "tx": 6, "ty": -4}
 }
