@@ -101,7 +101,7 @@
   "100": {"id": 1025071, "type": "phy", "class": "super", "eza": 1, "tx": 6, "ty": -4},
   "101": {"id": 1025511, "type": "str", "class": "super", "eza": 1, "tx": 6, "ty": -4},
   "102": {"id": 1025531, "type": "agl", "class": "super", "eza": 1, "tx": 6, "ty": -4},
-  "103": {"id": 1025091, "type": "teq", "class": "super", "tx": 6, "ty": -4},
+  "103": {"id": 1025091, "type": "teq", "class": "super", "eza": 1, "tx": 6, "ty": -4},
   "104": {"id": 1025801, "type": "int", "class": "super", "eza": 1, "tx": 6, "ty": -4},
   "105": {"id": 1026201, "type": "str", "class": "extreme", "tx": 6, "ty": -4},
   "106": {"id": 1026251, "type": "phy", "class": "super", "eza": 1, "tx": 6, "ty": -4, "alt": {"id": 1034461, "tx": 6, "ty": -4}},

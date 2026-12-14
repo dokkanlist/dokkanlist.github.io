@@ -75,7 +75,7 @@
   "74": {"id": 1021621, "type": "phy", "class": "super", "eza": 1, "tx": -1, "ty": 1},
   "75": {"id": 1021431, "type": "phy", "class": "extreme", "eza": 1, "tx": -1, "ty": 1},
   "76": {"id": 1021481, "type": "int", "class": "super", "eza": 1, "tx": -1, "ty": 1},
-  "77": {"id": 1021971, "type": "str", "class": "super", "tx": -1, "ty": 1},
+  "77": {"id": 1021971, "type": "str", "class": "super", "eza": 1, "tx": -1, "ty": 1},
   "78": {"id": 1021881, "type": "int", "class": "extreme", "eza": 1, "tx": -1, "ty": 1},
   "79": {"id": 1022091, "type": "teq", "class": "extreme", "eza": 1, "tx": -1, "ty": 1},
   "80": {"id": 1021651, "type": "str", "class": "super", "eza": 1, "tx": -1, "ty": 1},
@@ -195,5 +195,6 @@
   "194": {"id": 1034151, "type": "int", "class": "extreme", "tx": 8, "ty": -1},
   "195": {"id": 1034201, "type": "int", "class": "super", "tx": -2, "ty": -3},
   "196": {"id": 1034591, "type": "agl", "class": "super", "tx": -1, "ty": 1},
-  "197": {"id": 1033731, "type": "str", "class": "super", "tx": -1, "ty": 1}
+  "197": {"id": 1033731, "type": "str", "class": "super", "tx": -1, "ty": 1},
+  "198": {"id": 1034901, "type": "str", "class": "super", "tx": -1, "ty": 1}
 }
