@@ -14,7 +14,7 @@
   "13": {"id": 1006211, "type": "teq", "class": "super", "eza": 2, "tx": 6, "ty": -4},
   "14": {"id": 1008631, "type": "agl", "class": "super", "eza": 2, "tx": 6, "ty": -4},
   "15": {"id": 1008091, "type": "int", "class": "extreme", "eza": 2, "tx": 6, "ty": -4},
-  "16": {"id": 1007391, "type": "teq", "class": "extreme", "eza": 1, "tx": 6, "ty": -4},
+  "16": {"id": 1007391, "type": "teq", "class": "extreme", "eza": 2, "tx": 6, "ty": -4},
   "17": {"id": 1008711, "type": "str", "class": "extreme", "eza": 2, "tx": 6, "ty": -4},
   "18": {"id": 1008851, "type": "phy", "class": "extreme", "eza": 2, "tx": 6, "ty": -4},
   "19": {"id": 1009331, "type": "phy", "class": "super", "eza": 2, "tx": 6, "ty": -4},
@@ -145,5 +145,7 @@
   "144": {"id": 1033841, "type": "teq", "class": "extreme", "tx": 6, "ty": -4},
   "145": {"id": 1034301, "type": "phy", "class": "super", "tx": 6, "ty": -4},
   "146": {"id": 1034731, "type": "teq", "class": "super", "tx": 6, "ty": -4},
-  "147": {"id": 1027821, "type": "phy", "class": "super", "tx": 6, "ty": -4}
+  "147": {"id": 1027821, "type": "phy", "class": "super", "tx": 6, "ty": -4},
+  "148": {"id": 1034961, "type": "int", "class": "super", "tx": 6, "ty": -4},
+  "149": {"id": 1034991, "type": "agl", "class": "extreme", "tx": 6, "ty": -4}
 }
